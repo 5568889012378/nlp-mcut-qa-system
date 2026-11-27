@@ -53,3 +53,7 @@ data/processed/**/*.json
 !data/processed/**/.keep
 models/
 data/embeddings/
+
+# Week 12
+data/processed_v2/
+data/processed_v2_800/
